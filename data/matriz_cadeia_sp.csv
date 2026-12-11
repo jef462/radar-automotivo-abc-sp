@@ -1,0 +1,43 @@
+﻿municipio,regiao,latitude,longitude,custo_energia_kwh,subsistema,cnae_ref,exposicao_eletrificacao,fator_impacto_bev,fator_impacto_hev,nacionalizacao_atual_pct,empregos_diretos_atual,ticket_medio_veiculo_brl
+São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,0.78,Powertrain Combustão & Exaustão,2941-7,Alta Substituição (-65% conteúdo em BEV),-0.65,-0.15,82.0,11730,14200
+São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,0.78,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,Reengenharia Térmica (Chillers/Baterias),-0.22,0.1,76.0,6188,4800
+São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,0.78,"Suspensão, Eixos & Direção",2944-1,Resiliente / Reforço Estrutural (+Peso Bateria),0.08,0.05,86.0,9996,9600
+São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,0.78,Freios & Sistemas Regenerativos,2943-3,Adaptação (Menor desgaste pastilha / Maior eletrônica),-0.12,-0.04,80.0,5372,4100
+São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,0.78,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,Expansão Forte (+Alta Tensão & ADAS),0.55,0.35,44.0,7344,11500
+São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,0.78,"Estamparia, Carroceria & Acabamento",2930-1,Estável (Ameaça apenas via importação CKD/SKD),0.02,0.02,91.0,14110,16800
+Santo André,Grande ABC,-23.6742,-46.5436,0.78,Powertrain Combustão & Exaustão,2941-7,Alta Substituição (-65% conteúdo em BEV),-0.65,-0.15,82.0,4140,14200
+Santo André,Grande ABC,-23.6742,-46.5436,0.78,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,Reengenharia Térmica (Chillers/Baterias),-0.22,0.1,76.0,2184,4800
+Santo André,Grande ABC,-23.6742,-46.5436,0.78,"Suspensão, Eixos & Direção",2944-1,Resiliente / Reforço Estrutural (+Peso Bateria),0.08,0.05,86.0,3528,9600
+Santo André,Grande ABC,-23.6742,-46.5436,0.78,Freios & Sistemas Regenerativos,2943-3,Adaptação (Menor desgaste pastilha / Maior eletrônica),-0.12,-0.04,80.0,1896,4100
+Santo André,Grande ABC,-23.6742,-46.5436,0.78,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,Expansão Forte (+Alta Tensão & ADAS),0.55,0.35,44.0,2592,11500
+Santo André,Grande ABC,-23.6742,-46.5436,0.78,"Estamparia, Carroceria & Acabamento",2930-1,Estável (Ameaça apenas via importação CKD/SKD),0.02,0.02,91.0,4980,16800
+Diadema,Grande ABC,-23.6813,-46.6205,0.78,Powertrain Combustão & Exaustão,2941-7,Alta Substituição (-65% conteúdo em BEV),-0.65,-0.15,82.0,3105,14200
+Diadema,Grande ABC,-23.6813,-46.6205,0.78,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,Reengenharia Térmica (Chillers/Baterias),-0.22,0.1,76.0,1638,4800
+Diadema,Grande ABC,-23.6813,-46.6205,0.78,"Suspensão, Eixos & Direção",2944-1,Resiliente / Reforço Estrutural (+Peso Bateria),0.08,0.05,86.0,2646,9600
+Diadema,Grande ABC,-23.6813,-46.6205,0.78,Freios & Sistemas Regenerativos,2943-3,Adaptação (Menor desgaste pastilha / Maior eletrônica),-0.12,-0.04,80.0,1422,4100
+Diadema,Grande ABC,-23.6813,-46.6205,0.78,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,Expansão Forte (+Alta Tensão & ADAS),0.55,0.35,44.0,1944,11500
+Diadema,Grande ABC,-23.6813,-46.6205,0.78,"Estamparia, Carroceria & Acabamento",2930-1,Estável (Ameaça apenas via importação CKD/SKD),0.02,0.02,91.0,3735,16800
+São Caetano do Sul,Grande ABC,-23.6229,-46.5548,0.78,Powertrain Combustão & Exaustão,2941-7,Alta Substituição (-65% conteúdo em BEV),-0.65,-0.15,82.0,2760,14200
+São Caetano do Sul,Grande ABC,-23.6229,-46.5548,0.78,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,Reengenharia Térmica (Chillers/Baterias),-0.22,0.1,76.0,1456,4800
+São Caetano do Sul,Grande ABC,-23.6229,-46.5548,0.78,"Suspensão, Eixos & Direção",2944-1,Resiliente / Reforço Estrutural (+Peso Bateria),0.08,0.05,86.0,2352,9600
+São Caetano do Sul,Grande ABC,-23.6229,-46.5548,0.78,Freios & Sistemas Regenerativos,2943-3,Adaptação (Menor desgaste pastilha / Maior eletrônica),-0.12,-0.04,80.0,1264,4100
+São Caetano do Sul,Grande ABC,-23.6229,-46.5548,0.78,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,Expansão Forte (+Alta Tensão & ADAS),0.55,0.35,44.0,1728,11500
+São Caetano do Sul,Grande ABC,-23.6229,-46.5548,0.78,"Estamparia, Carroceria & Acabamento",2930-1,Estável (Ameaça apenas via importação CKD/SKD),0.02,0.02,91.0,3320,16800
+Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,0.74,Powertrain Combustão & Exaustão,2941-7,Alta Substituição (-65% conteúdo em BEV),-0.65,-0.15,82.0,4830,14200
+Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,0.74,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,Reengenharia Térmica (Chillers/Baterias),-0.22,0.1,76.0,2548,4800
+Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,0.74,"Suspensão, Eixos & Direção",2944-1,Resiliente / Reforço Estrutural (+Peso Bateria),0.08,0.05,86.0,4116,9600
+Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,0.74,Freios & Sistemas Regenerativos,2943-3,Adaptação (Menor desgaste pastilha / Maior eletrônica),-0.12,-0.04,80.0,2212,4100
+Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,0.74,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,Expansão Forte (+Alta Tensão & ADAS),0.55,0.35,44.0,3024,11500
+Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,0.74,"Estamparia, Carroceria & Acabamento",2930-1,Estável (Ameaça apenas via importação CKD/SKD),0.02,0.02,91.0,5810,16800
+Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,0.75,Powertrain Combustão & Exaustão,2941-7,Alta Substituição (-65% conteúdo em BEV),-0.65,-0.15,82.0,4485,14200
+Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,0.75,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,Reengenharia Térmica (Chillers/Baterias),-0.22,0.1,76.0,2366,4800
+Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,0.75,"Suspensão, Eixos & Direção",2944-1,Resiliente / Reforço Estrutural (+Peso Bateria),0.08,0.05,86.0,3822,9600
+Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,0.75,Freios & Sistemas Regenerativos,2943-3,Adaptação (Menor desgaste pastilha / Maior eletrônica),-0.12,-0.04,80.0,2054,4100
+Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,0.75,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,Expansão Forte (+Alta Tensão & ADAS),0.55,0.35,44.0,2808,11500
+Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,0.75,"Estamparia, Carroceria & Acabamento",2930-1,Estável (Ameaça apenas via importação CKD/SKD),0.02,0.02,91.0,5395,16800
+Campinas / Limeira,Interior Centro,-22.9099,-47.0626,0.75,Powertrain Combustão & Exaustão,2941-7,Alta Substituição (-65% conteúdo em BEV),-0.65,-0.15,82.0,3450,14200
+Campinas / Limeira,Interior Centro,-22.9099,-47.0626,0.75,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,Reengenharia Térmica (Chillers/Baterias),-0.22,0.1,76.0,1820,4800
+Campinas / Limeira,Interior Centro,-22.9099,-47.0626,0.75,"Suspensão, Eixos & Direção",2944-1,Resiliente / Reforço Estrutural (+Peso Bateria),0.08,0.05,86.0,2940,9600
+Campinas / Limeira,Interior Centro,-22.9099,-47.0626,0.75,Freios & Sistemas Regenerativos,2943-3,Adaptação (Menor desgaste pastilha / Maior eletrônica),-0.12,-0.04,80.0,1580,4100
+Campinas / Limeira,Interior Centro,-22.9099,-47.0626,0.75,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,Expansão Forte (+Alta Tensão & ADAS),0.55,0.35,44.0,2160,11500
+Campinas / Limeira,Interior Centro,-22.9099,-47.0626,0.75,"Estamparia, Carroceria & Acabamento",2930-1,Estável (Ameaça apenas via importação CKD/SKD),0.02,0.02,91.0,4150,16800

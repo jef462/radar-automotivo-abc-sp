@@ -1,0 +1,631 @@
+﻿cenario,ano,municipio,regiao,latitude,longitude,subsistema,cnae_ref,selic_aa,dolar,share_eletrificados_pct,empregos_base,empregos_projetados,saldo_empregos,faturamento_base_mi,faturamento_proj_mi,impacto_faturamento_mi
+1. Transição Gradual (Nacionalização Alta),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,11730,10533,-1197,1582.38,1420.88,-161.49
+1. Transição Gradual (Nacionalização Alta),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,6188,5791,-397,282.17,264.07,-18.1
+1. Transição Gradual (Nacionalização Alta),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,9996,9479,-517,911.64,864.52,-47.11
+1. Transição Gradual (Nacionalização Alta),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,5372,5000,-372,209.24,194.77,-14.47
+1. Transição Gradual (Nacionalização Alta),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,7344,7229,-115,802.33,789.81,-12.53
+1. Transição Gradual (Nacionalização Alta),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,14110,13324,-786,2251.96,2126.45,-125.51
+1. Transição Gradual (Nacionalização Alta),2026,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4140,3717,-423,558.49,501.49,-57.0
+1. Transição Gradual (Nacionalização Alta),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2184,2044,-140,99.59,93.2,-6.39
+1. Transição Gradual (Nacionalização Alta),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,3528,3346,-182,321.75,305.13,-16.63
+1. Transição Gradual (Nacionalização Alta),2026,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1896,1765,-131,73.85,68.74,-5.11
+1. Transição Gradual (Nacionalização Alta),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2592,2552,-40,283.18,278.75,-4.42
+1. Transição Gradual (Nacionalização Alta),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,4980,4702,-278,794.81,750.51,-44.3
+1. Transição Gradual (Nacionalização Alta),2026,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,3105,2788,-317,418.86,376.12,-42.75
+1. Transição Gradual (Nacionalização Alta),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1638,1533,-105,74.69,69.9,-4.79
+1. Transição Gradual (Nacionalização Alta),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2646,2509,-137,241.32,228.84,-12.47
+1. Transição Gradual (Nacionalização Alta),2026,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1422,1324,-98,55.39,51.56,-3.83
+1. Transição Gradual (Nacionalização Alta),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,1944,1914,-30,212.38,209.07,-3.32
+1. Transição Gradual (Nacionalização Alta),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,3735,3527,-208,596.11,562.88,-33.22
+1. Transição Gradual (Nacionalização Alta),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,2760,2478,-282,372.32,334.33,-38.0
+1. Transição Gradual (Nacionalização Alta),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1456,1363,-93,66.39,62.13,-4.26
+1. Transição Gradual (Nacionalização Alta),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2352,2230,-122,214.5,203.42,-11.09
+1. Transição Gradual (Nacionalização Alta),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1264,1177,-87,49.23,45.83,-3.41
+1. Transição Gradual (Nacionalização Alta),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,1728,1701,-27,188.78,185.84,-2.95
+1. Transição Gradual (Nacionalização Alta),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,3320,3135,-185,529.87,500.34,-29.53
+1. Transição Gradual (Nacionalização Alta),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4830,4399,-431,651.57,593.38,-58.19
+1. Transição Gradual (Nacionalização Alta),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2548,2418,-130,116.19,110.28,-5.91
+1. Transição Gradual (Nacionalização Alta),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,4116,3959,-157,375.38,361.03,-14.34
+1. Transição Gradual (Nacionalização Alta),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,2212,2088,-124,86.16,81.34,-4.82
+1. Transição Gradual (Nacionalização Alta),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,3024,3019,-5,330.37,329.83,-0.54
+1. Transição Gradual (Nacionalização Alta),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,5810,5564,-246,927.28,888.03,-39.25
+1. Transição Gradual (Nacionalização Alta),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4485,4070,-415,605.03,549.06,-55.96
+1. Transição Gradual (Nacionalização Alta),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2366,2238,-128,107.89,102.04,-5.85
+1. Transição Gradual (Nacionalização Alta),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,3822,3663,-159,348.57,334.07,-14.49
+1. Transição Gradual (Nacionalização Alta),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,2054,1932,-122,80.0,75.26,-4.74
+1. Transição Gradual (Nacionalização Alta),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2808,2794,-14,306.77,305.2,-1.57
+1. Transição Gradual (Nacionalização Alta),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,5395,5149,-246,861.04,821.71,-39.33
+1. Transição Gradual (Nacionalização Alta),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,3450,3131,-319,465.4,422.36,-43.05
+1. Transição Gradual (Nacionalização Alta),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1820,1721,-99,82.99,78.5,-4.5
+1. Transição Gradual (Nacionalização Alta),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2940,2818,-122,268.13,256.98,-11.15
+1. Transição Gradual (Nacionalização Alta),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1580,1486,-94,61.54,57.89,-3.65
+1. Transição Gradual (Nacionalização Alta),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2160,2149,-11,235.98,234.77,-1.21
+1. Transição Gradual (Nacionalização Alta),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,4150,3960,-190,662.34,632.09,-30.25
+1. Transição Gradual (Nacionalização Alta),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,11.0,5.6,21.0,11730,10192,-1538,1582.38,1374.84,-207.54
+1. Transição Gradual (Nacionalização Alta),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.6,21.0,6188,5767,-421,282.17,262.96,-19.22
+1. Transição Gradual (Nacionalização Alta),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,11.0,5.6,21.0,9996,9548,-448,911.64,870.77,-40.86
+1. Transição Gradual (Nacionalização Alta),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,11.0,5.6,21.0,5372,4974,-398,209.24,193.73,-15.51
+1. Transição Gradual (Nacionalização Alta),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.6,21.0,7344,7455,111,802.33,814.49,12.16
+1. Transição Gradual (Nacionalização Alta),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.6,21.0,14110,13381,-729,2251.96,2135.63,-116.33
+1. Transição Gradual (Nacionalização Alta),2027,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,11.0,5.6,21.0,4140,3597,-543,558.49,485.24,-73.25
+1. Transição Gradual (Nacionalização Alta),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.6,21.0,2184,2035,-149,99.59,92.81,-6.78
+1. Transição Gradual (Nacionalização Alta),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,11.0,5.6,21.0,3528,3370,-158,321.75,307.33,-14.42
+1. Transição Gradual (Nacionalização Alta),2027,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,11.0,5.6,21.0,1896,1755,-141,73.85,68.37,-5.47
+1. Transição Gradual (Nacionalização Alta),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.6,21.0,2592,2631,39,283.18,287.47,4.29
+1. Transição Gradual (Nacionalização Alta),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.6,21.0,4980,4723,-257,794.81,753.75,-41.06
+1. Transição Gradual (Nacionalização Alta),2027,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,11.0,5.6,21.0,3105,2698,-407,418.86,363.93,-54.94
+1. Transição Gradual (Nacionalização Alta),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.6,21.0,1638,1526,-112,74.69,69.61,-5.09
+1. Transição Gradual (Nacionalização Alta),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,11.0,5.6,21.0,2646,2527,-119,241.32,230.5,-10.82
+1. Transição Gradual (Nacionalização Alta),2027,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,11.0,5.6,21.0,1422,1317,-105,55.39,51.28,-4.11
+1. Transição Gradual (Nacionalização Alta),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.6,21.0,1944,1973,29,212.38,215.6,3.22
+1. Transição Gradual (Nacionalização Alta),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.6,21.0,3735,3542,-193,596.11,565.31,-30.79
+1. Transição Gradual (Nacionalização Alta),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,11.0,5.6,21.0,2760,2398,-362,372.32,323.49,-48.83
+1. Transição Gradual (Nacionalização Alta),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.6,21.0,1456,1357,-99,66.39,61.87,-4.52
+1. Transição Gradual (Nacionalização Alta),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,11.0,5.6,21.0,2352,2247,-105,214.5,204.89,-9.61
+1. Transição Gradual (Nacionalização Alta),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,11.0,5.6,21.0,1264,1170,-94,49.23,45.58,-3.65
+1. Transição Gradual (Nacionalização Alta),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.6,21.0,1728,1754,26,188.78,191.65,2.86
+1. Transição Gradual (Nacionalização Alta),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.6,21.0,3320,3148,-172,529.87,502.5,-27.37
+1. Transição Gradual (Nacionalização Alta),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,11.0,5.6,21.0,4830,4256,-574,651.57,574.15,-77.42
+1. Transição Gradual (Nacionalização Alta),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.6,21.0,2548,2408,-140,116.19,109.81,-6.37
+1. Transição Gradual (Nacionalização Alta),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,11.0,5.6,21.0,4116,3987,-129,375.38,363.65,-11.73
+1. Transição Gradual (Nacionalização Alta),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,11.0,5.6,21.0,2212,2077,-135,86.16,80.9,-5.25
+1. Transição Gradual (Nacionalização Alta),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.6,21.0,3024,3113,89,330.37,340.14,9.77
+1. Transição Gradual (Nacionalização Alta),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.6,21.0,5810,5588,-222,927.28,891.86,-35.41
+1. Transição Gradual (Nacionalização Alta),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,11.0,5.6,21.0,4485,3938,-547,605.03,531.27,-73.76
+1. Transição Gradual (Nacionalização Alta),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.6,21.0,2366,2228,-138,107.89,101.61,-6.28
+1. Transição Gradual (Nacionalização Alta),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,11.0,5.6,21.0,3822,3690,-132,348.57,336.49,-12.08
+1. Transição Gradual (Nacionalização Alta),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,11.0,5.6,21.0,2054,1922,-132,80.0,74.86,-5.14
+1. Transição Gradual (Nacionalização Alta),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.6,21.0,2808,2881,73,306.77,314.74,7.97
+1. Transição Gradual (Nacionalização Alta),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.6,21.0,5395,5171,-224,861.04,825.26,-35.78
+1. Transição Gradual (Nacionalização Alta),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,11.0,5.6,21.0,3450,3029,-421,465.4,408.67,-56.74
+1. Transição Gradual (Nacionalização Alta),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.6,21.0,1820,1714,-106,82.99,78.16,-4.83
+1. Transição Gradual (Nacionalização Alta),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,11.0,5.6,21.0,2940,2838,-102,268.13,258.84,-9.29
+1. Transição Gradual (Nacionalização Alta),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,11.0,5.6,21.0,1580,1478,-102,61.54,57.59,-3.96
+1. Transição Gradual (Nacionalização Alta),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.6,21.0,2160,2216,56,235.98,242.11,6.13
+1. Transição Gradual (Nacionalização Alta),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.6,21.0,4150,3978,-172,662.34,634.81,-27.53
+1. Transição Gradual (Nacionalização Alta),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,10.0,5.5,29.0,11730,9797,-1933,1582.38,1321.58,-260.79
+1. Transição Gradual (Nacionalização Alta),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.5,29.0,6188,5712,-476,282.17,260.48,-21.69
+1. Transição Gradual (Nacionalização Alta),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,10.0,5.5,29.0,9996,9568,-428,911.64,872.56,-39.08
+1. Transição Gradual (Nacionalização Alta),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,10.0,5.5,29.0,5372,4921,-451,209.24,191.69,-17.55
+1. Transição Gradual (Nacionalização Alta),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.5,29.0,7344,7643,299,802.33,835.05,32.72
+1. Transição Gradual (Nacionalização Alta),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.5,29.0,14110,13370,-740,2251.96,2133.83,-118.13
+1. Transição Gradual (Nacionalização Alta),2028,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,10.0,5.5,29.0,4140,3458,-682,558.49,466.44,-92.04
+1. Transição Gradual (Nacionalização Alta),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.5,29.0,2184,2016,-168,99.59,91.94,-7.65
+1. Transição Gradual (Nacionalização Alta),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,10.0,5.5,29.0,3528,3377,-151,321.75,307.96,-13.79
+1. Transição Gradual (Nacionalização Alta),2028,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,10.0,5.5,29.0,1896,1737,-159,73.85,67.65,-6.2
+1. Transição Gradual (Nacionalização Alta),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.5,29.0,2592,2698,106,283.18,294.72,11.55
+1. Transição Gradual (Nacionalização Alta),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.5,29.0,4980,4719,-261,794.81,753.12,-41.69
+1. Transição Gradual (Nacionalização Alta),2028,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,10.0,5.5,29.0,3105,2593,-512,418.86,349.83,-69.03
+1. Transição Gradual (Nacionalização Alta),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.5,29.0,1638,1512,-126,74.69,68.95,-5.74
+1. Transição Gradual (Nacionalização Alta),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,10.0,5.5,29.0,2646,2533,-113,241.32,230.97,-10.34
+1. Transição Gradual (Nacionalização Alta),2028,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,10.0,5.5,29.0,1422,1303,-119,55.39,50.74,-4.65
+1. Transição Gradual (Nacionalização Alta),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.5,29.0,1944,2023,79,212.38,221.04,8.66
+1. Transição Gradual (Nacionalização Alta),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.5,29.0,3735,3539,-196,596.11,564.84,-31.27
+1. Transição Gradual (Nacionalização Alta),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,10.0,5.5,29.0,2760,2305,-455,372.32,310.96,-61.36
+1. Transição Gradual (Nacionalização Alta),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.5,29.0,1456,1344,-112,66.39,61.29,-5.1
+1. Transição Gradual (Nacionalização Alta),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,10.0,5.5,29.0,2352,2251,-101,214.5,205.31,-9.19
+1. Transição Gradual (Nacionalização Alta),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,10.0,5.5,29.0,1264,1158,-106,49.23,45.1,-4.13
+1. Transição Gradual (Nacionalização Alta),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.5,29.0,1728,1798,70,188.78,196.48,7.7
+1. Transição Gradual (Nacionalização Alta),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.5,29.0,3320,3146,-174,529.87,502.08,-27.79
+1. Transição Gradual (Nacionalização Alta),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,10.0,5.5,29.0,4830,4091,-739,651.57,551.91,-99.66
+1. Transição Gradual (Nacionalização Alta),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.5,29.0,2548,2386,-162,116.19,108.78,-7.41
+1. Transição Gradual (Nacionalização Alta),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,10.0,5.5,29.0,4116,3996,-120,375.38,364.39,-10.99
+1. Transição Gradual (Nacionalização Alta),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,10.0,5.5,29.0,2212,2055,-157,86.16,80.05,-6.11
+1. Transição Gradual (Nacionalização Alta),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.5,29.0,3024,3192,168,330.37,348.73,18.35
+1. Transição Gradual (Nacionalização Alta),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.5,29.0,5810,5583,-227,927.28,891.11,-36.17
+1. Transição Gradual (Nacionalização Alta),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,10.0,5.5,29.0,4485,3786,-699,605.03,510.69,-94.33
+1. Transição Gradual (Nacionalização Alta),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.5,29.0,2366,2207,-159,107.89,100.66,-7.23
+1. Transição Gradual (Nacionalização Alta),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,10.0,5.5,29.0,3822,3697,-125,348.57,337.18,-11.39
+1. Transição Gradual (Nacionalização Alta),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,10.0,5.5,29.0,2054,1902,-152,80.0,74.07,-5.93
+1. Transição Gradual (Nacionalização Alta),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.5,29.0,2808,2954,146,306.77,322.68,15.91
+1. Transição Gradual (Nacionalização Alta),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.5,29.0,5395,5166,-229,861.04,824.56,-36.48
+1. Transição Gradual (Nacionalização Alta),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,10.0,5.5,29.0,3450,2912,-538,465.4,392.84,-72.56
+1. Transição Gradual (Nacionalização Alta),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.5,29.0,1820,1698,-122,82.99,77.43,-5.56
+1. Transição Gradual (Nacionalização Alta),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,10.0,5.5,29.0,2940,2844,-96,268.13,259.37,-8.76
+1. Transição Gradual (Nacionalização Alta),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,10.0,5.5,29.0,1580,1463,-117,61.54,56.98,-4.56
+1. Transição Gradual (Nacionalização Alta),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.5,29.0,2160,2272,112,235.98,248.22,12.24
+1. Transição Gradual (Nacionalização Alta),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.5,29.0,4150,3974,-176,662.34,634.28,-28.06
+1. Transição Gradual (Nacionalização Alta),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,9.25,5.45,38.0,11730,9328,-2402,1582.38,1258.37,-324.0
+1. Transição Gradual (Nacionalização Alta),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,9.25,5.45,38.0,6188,5643,-545,282.17,257.34,-24.83
+1. Transição Gradual (Nacionalização Alta),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,9.25,5.45,38.0,9996,9593,-403,911.64,874.89,-36.75
+1. Transição Gradual (Nacionalização Alta),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,9.25,5.45,38.0,5372,4862,-510,209.24,189.36,-19.88
+1. Transição Gradual (Nacionalização Alta),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,9.25,5.45,38.0,7344,7863,519,802.33,859.07,56.74
+1. Transição Gradual (Nacionalização Alta),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,9.25,5.45,38.0,14110,13360,-750,2251.96,2132.29,-119.67
+1. Transição Gradual (Nacionalização Alta),2029,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,9.25,5.45,38.0,4140,3292,-848,558.49,444.13,-114.35
+1. Transição Gradual (Nacionalização Alta),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,9.25,5.45,38.0,2184,1992,-192,99.59,90.83,-8.76
+1. Transição Gradual (Nacionalização Alta),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,9.25,5.45,38.0,3528,3386,-142,321.75,308.78,-12.97
+1. Transição Gradual (Nacionalização Alta),2029,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,9.25,5.45,38.0,1896,1716,-180,73.85,66.83,-7.02
+1. Transição Gradual (Nacionalização Alta),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,9.25,5.45,38.0,2592,2775,183,283.18,303.2,20.02
+1. Transição Gradual (Nacionalização Alta),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,9.25,5.45,38.0,4980,4715,-265,794.81,752.57,-42.23
+1. Transição Gradual (Nacionalização Alta),2029,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,9.25,5.45,38.0,3105,2469,-636,418.86,333.1,-85.77
+1. Transição Gradual (Nacionalização Alta),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,9.25,5.45,38.0,1638,1494,-144,74.69,68.12,-6.57
+1. Transição Gradual (Nacionalização Alta),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,9.25,5.45,38.0,2646,2539,-107,241.32,231.59,-9.73
+1. Transição Gradual (Nacionalização Alta),2029,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,9.25,5.45,38.0,1422,1287,-135,55.39,50.12,-5.26
+1. Transição Gradual (Nacionalização Alta),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,9.25,5.45,38.0,1944,2081,137,212.38,227.4,15.02
+1. Transição Gradual (Nacionalização Alta),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,9.25,5.45,38.0,3735,3537,-198,596.11,564.43,-31.68
+1. Transição Gradual (Nacionalização Alta),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,9.25,5.45,38.0,2760,2195,-565,372.32,296.09,-76.24
+1. Transição Gradual (Nacionalização Alta),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,9.25,5.45,38.0,1456,1328,-128,66.39,60.55,-5.84
+1. Transição Gradual (Nacionalização Alta),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,9.25,5.45,38.0,2352,2257,-95,214.5,205.86,-8.65
+1. Transição Gradual (Nacionalização Alta),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,9.25,5.45,38.0,1264,1144,-120,49.23,44.55,-4.68
+1. Transição Gradual (Nacionalização Alta),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,9.25,5.45,38.0,1728,1850,122,188.78,202.13,13.35
+1. Transição Gradual (Nacionalização Alta),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,9.25,5.45,38.0,3320,3144,-176,529.87,501.72,-28.16
+1. Transição Gradual (Nacionalização Alta),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,9.25,5.45,38.0,4830,3896,-934,651.57,525.51,-126.06
+1. Transição Gradual (Nacionalização Alta),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,9.25,5.45,38.0,2548,2357,-191,116.19,107.47,-8.72
+1. Transição Gradual (Nacionalização Alta),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,9.25,5.45,38.0,4116,4006,-110,375.38,365.36,-10.02
+1. Transição Gradual (Nacionalização Alta),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,9.25,5.45,38.0,2212,2030,-182,86.16,79.08,-7.08
+1. Transição Gradual (Nacionalização Alta),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,9.25,5.45,38.0,3024,3284,260,330.37,358.76,28.38
+1. Transição Gradual (Nacionalização Alta),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,9.25,5.45,38.0,5810,5579,-231,927.28,890.47,-36.81
+1. Transição Gradual (Nacionalização Alta),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,9.25,5.45,38.0,4485,3605,-880,605.03,486.27,-118.76
+1. Transição Gradual (Nacionalização Alta),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,9.25,5.45,38.0,2366,2181,-185,107.89,99.44,-8.45
+1. Transição Gradual (Nacionalização Alta),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,9.25,5.45,38.0,3822,3707,-115,348.57,338.08,-10.49
+1. Transição Gradual (Nacionalização Alta),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,9.25,5.45,38.0,2054,1879,-175,80.0,73.17,-6.83
+1. Transição Gradual (Nacionalização Alta),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,9.25,5.45,38.0,2808,3039,231,306.77,331.97,25.19
+1. Transição Gradual (Nacionalização Alta),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,9.25,5.45,38.0,5395,5163,-232,861.04,823.97,-37.07
+1. Transição Gradual (Nacionalização Alta),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,9.25,5.45,38.0,3450,2773,-677,465.4,374.05,-91.35
+1. Transição Gradual (Nacionalização Alta),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,9.25,5.45,38.0,1820,1678,-142,82.99,76.49,-6.5
+1. Transição Gradual (Nacionalização Alta),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,9.25,5.45,38.0,2940,2852,-88,268.13,260.06,-8.07
+1. Transição Gradual (Nacionalização Alta),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,9.25,5.45,38.0,1580,1445,-135,61.54,56.29,-5.25
+1. Transição Gradual (Nacionalização Alta),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,9.25,5.45,38.0,2160,2337,177,235.98,255.36,19.38
+1. Transição Gradual (Nacionalização Alta),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,9.25,5.45,38.0,4150,3971,-179,662.34,633.82,-28.52
+1. Transição Gradual (Nacionalização Alta),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,8.75,5.4,46.0,11730,8926,-2804,1582.38,1204.14,-378.23
+1. Transição Gradual (Nacionalização Alta),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,8.75,5.4,46.0,6188,5584,-604,282.17,254.62,-27.56
+1. Transição Gradual (Nacionalização Alta),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,8.75,5.4,46.0,9996,9603,-393,911.64,875.75,-35.88
+1. Transição Gradual (Nacionalização Alta),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,8.75,5.4,46.0,5372,4804,-568,209.24,187.13,-22.11
+1. Transição Gradual (Nacionalização Alta),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,8.75,5.4,46.0,7344,8042,698,802.33,878.62,76.29
+1. Transição Gradual (Nacionalização Alta),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,8.75,5.4,46.0,14110,13335,-775,2251.96,2128.3,-123.65
+1. Transição Gradual (Nacionalização Alta),2030,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,8.75,5.4,46.0,4140,3150,-990,558.49,424.99,-133.49
+1. Transição Gradual (Nacionalização Alta),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,8.75,5.4,46.0,2184,1971,-213,99.59,89.86,-9.73
+1. Transição Gradual (Nacionalização Alta),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,8.75,5.4,46.0,3528,3389,-139,321.75,309.09,-12.66
+1. Transição Gradual (Nacionalização Alta),2030,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,8.75,5.4,46.0,1896,1696,-200,73.85,66.05,-7.8
+1. Transição Gradual (Nacionalização Alta),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,8.75,5.4,46.0,2592,2838,246,283.18,310.1,26.92
+1. Transição Gradual (Nacionalização Alta),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,8.75,5.4,46.0,4980,4707,-273,794.81,751.17,-43.64
+1. Transição Gradual (Nacionalização Alta),2030,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,8.75,5.4,46.0,3105,2363,-742,418.86,318.74,-100.12
+1. Transição Gradual (Nacionalização Alta),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,8.75,5.4,46.0,1638,1478,-160,74.69,67.4,-7.29
+1. Transição Gradual (Nacionalização Alta),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,8.75,5.4,46.0,2646,2542,-104,241.32,231.82,-9.5
+1. Transição Gradual (Nacionalização Alta),2030,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,8.75,5.4,46.0,1422,1272,-150,55.39,49.54,-5.85
+1. Transição Gradual (Nacionalização Alta),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,8.75,5.4,46.0,1944,2129,185,212.38,232.58,20.19
+1. Transição Gradual (Nacionalização Alta),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,8.75,5.4,46.0,3735,3530,-205,596.11,563.37,-32.73
+1. Transição Gradual (Nacionalização Alta),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,8.75,5.4,46.0,2760,2100,-660,372.32,283.33,-89.0
+1. Transição Gradual (Nacionalização Alta),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,8.75,5.4,46.0,1456,1314,-142,66.39,59.91,-6.48
+1. Transição Gradual (Nacionalização Alta),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,8.75,5.4,46.0,2352,2259,-93,214.5,206.06,-8.44
+1. Transição Gradual (Nacionalização Alta),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,8.75,5.4,46.0,1264,1130,-134,49.23,44.03,-5.2
+1. Transição Gradual (Nacionalização Alta),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,8.75,5.4,46.0,1728,1892,164,188.78,206.73,17.95
+1. Transição Gradual (Nacionalização Alta),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,8.75,5.4,46.0,3320,3138,-182,529.87,500.78,-29.09
+1. Transição Gradual (Nacionalização Alta),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,8.75,5.4,46.0,4830,3728,-1102,651.57,502.86,-148.7
+1. Transição Gradual (Nacionalização Alta),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,8.75,5.4,46.0,2548,2332,-216,116.19,106.33,-9.86
+1. Transição Gradual (Nacionalização Alta),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,8.75,5.4,46.0,4116,4010,-106,375.38,365.73,-9.65
+1. Transição Gradual (Nacionalização Alta),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,8.75,5.4,46.0,2212,2006,-206,86.16,78.15,-8.01
+1. Transição Gradual (Nacionalização Alta),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,8.75,5.4,46.0,3024,3359,335,330.37,366.92,36.55
+1. Transição Gradual (Nacionalização Alta),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,8.75,5.4,46.0,5810,5569,-241,927.28,888.8,-38.47
+1. Transição Gradual (Nacionalização Alta),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,8.75,5.4,46.0,4485,3449,-1036,605.03,465.31,-139.72
+1. Transição Gradual (Nacionalização Alta),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,8.75,5.4,46.0,2366,2158,-208,107.89,98.39,-9.5
+1. Transição Gradual (Nacionalização Alta),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,8.75,5.4,46.0,3822,3711,-111,348.57,338.41,-10.15
+1. Transição Gradual (Nacionalização Alta),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,8.75,5.4,46.0,2054,1857,-197,80.0,72.31,-7.69
+1. Transição Gradual (Nacionalização Alta),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,8.75,5.4,46.0,2808,3108,300,306.77,339.52,32.75
+1. Transição Gradual (Nacionalização Alta),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,8.75,5.4,46.0,5395,5153,-242,861.04,822.43,-38.61
+1. Transição Gradual (Nacionalização Alta),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,8.75,5.4,46.0,3450,2653,-797,465.4,357.93,-107.47
+1. Transição Gradual (Nacionalização Alta),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,8.75,5.4,46.0,1820,1660,-160,82.99,75.68,-7.31
+1. Transição Gradual (Nacionalização Alta),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,8.75,5.4,46.0,2940,2854,-86,268.13,260.32,-7.81
+1. Transição Gradual (Nacionalização Alta),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,8.75,5.4,46.0,1580,1428,-152,61.54,55.63,-5.92
+1. Transição Gradual (Nacionalização Alta),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,8.75,5.4,46.0,2160,2391,231,235.98,261.17,25.19
+1. Transição Gradual (Nacionalização Alta),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,8.75,5.4,46.0,4150,3964,-186,662.34,632.64,-29.7
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,11730,10478,-1252,1582.38,1413.46,-168.92
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,6188,5752,-436,282.17,262.31,-19.87
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,9996,9443,-553,911.64,861.2,-50.44
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,5372,4972,-400,209.24,193.68,-15.56
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,7344,7122,-222,802.33,778.09,-24.24
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,14110,13291,-819,2251.96,2121.17,-130.79
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4140,3698,-442,558.49,498.87,-59.62
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2184,2030,-154,99.59,92.58,-7.01
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,3528,3333,-195,321.75,303.95,-17.8
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1896,1755,-141,73.85,68.36,-5.49
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2592,2514,-78,283.18,274.62,-8.56
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,4980,4691,-289,794.81,748.65,-46.16
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,3105,2774,-331,418.86,374.15,-44.71
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1638,1523,-115,74.69,69.43,-5.26
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2646,2500,-146,241.32,227.96,-13.35
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1422,1316,-106,55.39,51.27,-4.12
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,1944,1885,-59,212.38,205.97,-6.42
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,3735,3518,-217,596.11,561.49,-34.62
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,2760,2465,-295,372.32,332.58,-39.75
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1456,1353,-103,66.39,61.72,-4.67
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2352,2222,-130,214.5,202.63,-11.87
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1264,1170,-94,49.23,45.57,-3.66
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,1728,1676,-52,188.78,183.08,-5.7
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,3320,3127,-193,529.87,499.1,-30.77
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4830,4376,-454,651.57,590.28,-61.29
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2548,2402,-146,116.19,109.54,-6.65
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,4116,3943,-173,375.38,359.65,-15.73
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,2212,2077,-135,86.16,80.88,-5.28
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,3024,2974,-50,330.37,324.94,-5.43
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,5810,5550,-260,927.28,885.82,-41.45
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4485,4049,-436,605.03,546.2,-58.83
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2366,2223,-143,107.89,101.36,-6.53
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,3822,3649,-173,348.57,332.79,-15.78
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,2054,1921,-133,80.0,74.84,-5.16
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2808,2752,-56,306.77,300.67,-6.1
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,5395,5136,-259,861.04,819.67,-41.37
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,3450,3115,-335,465.4,420.15,-45.25
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1820,1710,-110,82.99,77.97,-5.02
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2940,2807,-133,268.13,255.99,-12.14
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1580,1478,-102,61.54,57.57,-3.97
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2160,2117,-43,235.98,231.29,-4.69
+2. Cenário Base (Ritmo Atual + CKD Parcial),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,4150,3951,-199,662.34,630.52,-31.82
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,11.75,5.8,24.0,11730,9889,-1841,1582.38,1334.02,-248.36
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,5.8,24.0,6188,5651,-537,282.17,257.69,-24.49
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,11.75,5.8,24.0,9996,9465,-531,911.64,863.25,-48.38
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,11.75,5.8,24.0,5372,4888,-484,209.24,190.39,-18.85
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,5.8,24.0,7344,7316,-28,802.33,799.27,-3.06
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,11.75,5.8,24.0,14110,13282,-828,2251.96,2119.87,-132.09
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,11.75,5.8,24.0,4140,3490,-650,558.49,470.83,-87.66
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,5.8,24.0,2184,1994,-190,99.59,90.95,-8.64
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,11.75,5.8,24.0,3528,3341,-187,321.75,304.68,-17.08
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,11.75,5.8,24.0,1896,1725,-171,73.85,67.19,-6.65
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,5.8,24.0,2592,2582,-10,283.18,282.1,-1.08
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,11.75,5.8,24.0,4980,4688,-292,794.81,748.19,-46.62
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,11.75,5.8,24.0,3105,2618,-487,418.86,353.12,-65.74
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,5.8,24.0,1638,1496,-142,74.69,68.21,-6.48
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,11.75,5.8,24.0,2646,2506,-140,241.32,228.51,-12.81
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,11.75,5.8,24.0,1422,1294,-128,55.39,50.4,-4.99
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,5.8,24.0,1944,1937,-7,212.38,211.57,-0.81
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,11.75,5.8,24.0,3735,3516,-219,596.11,561.14,-34.96
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,11.75,5.8,24.0,2760,2327,-433,372.32,313.89,-58.44
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,5.8,24.0,1456,1330,-126,66.39,60.63,-5.76
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,11.75,5.8,24.0,2352,2227,-125,214.5,203.12,-11.38
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,11.75,5.8,24.0,1264,1150,-114,49.23,44.8,-4.44
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,5.8,24.0,1728,1721,-7,188.78,188.06,-0.72
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,11.75,5.8,24.0,3320,3125,-195,529.87,498.79,-31.08
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,11.75,5.8,24.0,4830,4130,-700,651.57,557.1,-94.47
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,5.8,24.0,2548,2360,-188,116.19,107.61,-8.58
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,11.75,5.8,24.0,4116,3953,-163,375.38,360.5,-14.87
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,11.75,5.8,24.0,2212,2041,-171,86.16,79.51,-6.65
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,5.8,24.0,3024,3055,31,330.37,333.78,3.41
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,11.75,5.8,24.0,5810,5547,-263,927.28,885.28,-41.99
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,11.75,5.8,24.0,4485,3821,-664,605.03,515.5,-89.53
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,5.8,24.0,2366,2184,-182,107.89,99.58,-8.31
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,11.75,5.8,24.0,3822,3658,-164,348.57,333.58,-14.98
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,11.75,5.8,24.0,2054,1889,-165,80.0,73.57,-6.43
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,5.8,24.0,2808,2827,19,306.77,308.86,2.08
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,11.75,5.8,24.0,5395,5133,-262,861.04,819.17,-41.87
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,11.75,5.8,24.0,3450,2939,-511,465.4,396.54,-68.87
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,5.8,24.0,1820,1680,-140,82.99,76.6,-6.39
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,11.75,5.8,24.0,2940,2814,-126,268.13,256.6,-11.53
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,11.75,5.8,24.0,1580,1453,-127,61.54,56.59,-4.95
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,5.8,24.0,2160,2175,15,235.98,237.58,1.6
+2. Cenário Base (Ritmo Atual + CKD Parcial),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,11.75,5.8,24.0,4150,3948,-202,662.34,630.13,-32.21
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,11.0,5.85,35.0,11730,9236,-2494,1582.38,1245.88,-336.5
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.85,35.0,6188,5526,-662,282.17,251.99,-30.18
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,11.0,5.85,35.0,9996,9483,-513,911.64,864.84,-46.8
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,11.0,5.85,35.0,5372,4795,-577,209.24,186.77,-22.47
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.85,35.0,7344,7518,174,802.33,821.31,18.97
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.85,35.0,14110,13263,-847,2251.96,2116.76,-135.19
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,11.0,5.85,35.0,4140,3260,-880,558.49,439.72,-118.76
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.85,35.0,2184,1950,-234,99.59,88.94,-10.65
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,11.0,5.85,35.0,3528,3347,-181,321.75,305.24,-16.52
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,11.0,5.85,35.0,1896,1692,-204,73.85,65.92,-7.93
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.85,35.0,2592,2653,61,283.18,289.87,6.7
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.85,35.0,4980,4681,-299,794.81,747.09,-47.72
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,11.0,5.85,35.0,3105,2445,-660,418.86,329.79,-89.07
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.85,35.0,1638,1463,-175,74.69,66.7,-7.99
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,11.0,5.85,35.0,2646,2510,-136,241.32,228.93,-12.39
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,11.0,5.85,35.0,1422,1269,-153,55.39,49.44,-5.95
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.85,35.0,1944,1990,46,212.38,217.4,5.02
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.85,35.0,3735,3511,-224,596.11,560.32,-35.79
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,11.0,5.85,35.0,2760,2173,-587,372.32,293.15,-79.18
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.85,35.0,1456,1300,-156,66.39,59.29,-7.1
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,11.0,5.85,35.0,2352,2231,-121,214.5,203.49,-11.01
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,11.0,5.85,35.0,1264,1128,-136,49.23,43.95,-5.29
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.85,35.0,1728,1769,41,188.78,193.25,4.46
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.85,35.0,3320,3121,-199,529.87,498.06,-31.81
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,11.0,5.85,35.0,4830,3857,-973,651.57,520.29,-131.27
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.85,35.0,2548,2308,-240,116.19,105.23,-10.96
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,11.0,5.85,35.0,4116,3960,-156,375.38,361.16,-14.21
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,11.0,5.85,35.0,2212,2002,-210,86.16,78.0,-8.16
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.85,35.0,3024,3139,115,330.37,342.99,12.61
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.85,35.0,5810,5539,-271,927.28,883.98,-43.29
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,11.0,5.85,35.0,4485,3569,-916,605.03,481.44,-123.59
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.85,35.0,2366,2135,-231,107.89,97.37,-10.51
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,11.0,5.85,35.0,3822,3664,-158,348.57,334.19,-14.37
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,11.0,5.85,35.0,2054,1853,-201,80.0,72.17,-7.83
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.85,35.0,2808,2905,97,306.77,317.37,10.6
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.85,35.0,5395,5125,-270,861.04,817.97,-43.07
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,11.0,5.85,35.0,3450,2745,-705,465.4,370.34,-95.07
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.0,5.85,35.0,1820,1643,-177,82.99,74.9,-8.09
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,11.0,5.85,35.0,2940,2819,-121,268.13,257.07,-11.06
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,11.0,5.85,35.0,1580,1425,-155,61.54,55.52,-6.02
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.0,5.85,35.0,2160,2235,75,235.98,244.13,8.15
+2. Cenário Base (Ritmo Atual + CKD Parcial),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,11.0,5.85,35.0,4150,3942,-208,662.34,629.21,-33.13
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,10.5,5.9,47.0,11730,8489,-3241,1582.38,1145.2,-437.18
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.5,5.9,47.0,6188,5375,-813,282.17,245.08,-37.09
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,10.5,5.9,47.0,9996,9488,-508,911.64,865.31,-46.33
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,10.5,5.9,47.0,5372,4685,-687,209.24,182.48,-26.76
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.5,5.9,47.0,7344,7731,387,802.33,844.59,42.26
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,10.5,5.9,47.0,14110,13221,-889,2251.96,2110.09,-141.86
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,10.5,5.9,47.0,4140,2996,-1144,558.49,404.19,-154.3
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.5,5.9,47.0,2184,1897,-287,99.59,86.5,-13.09
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,10.5,5.9,47.0,3528,3349,-179,321.75,305.4,-16.35
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,10.5,5.9,47.0,1896,1654,-242,73.85,64.41,-9.44
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.5,5.9,47.0,2592,2729,137,283.18,298.09,14.91
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,10.5,5.9,47.0,4980,4666,-314,794.81,744.74,-50.07
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,10.5,5.9,47.0,3105,2247,-858,418.86,303.14,-115.72
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.5,5.9,47.0,1638,1423,-215,74.69,64.87,-9.82
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,10.5,5.9,47.0,2646,2512,-134,241.32,229.05,-12.26
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,10.5,5.9,47.0,1422,1240,-182,55.39,48.3,-7.08
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.5,5.9,47.0,1944,2046,102,212.38,223.57,11.19
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,10.5,5.9,47.0,3735,3500,-235,596.11,558.55,-37.55
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,10.5,5.9,47.0,2760,1997,-763,372.32,269.46,-102.87
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.5,5.9,47.0,1456,1265,-191,66.39,57.67,-8.73
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,10.5,5.9,47.0,2352,2232,-120,214.5,203.6,-10.9
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,10.5,5.9,47.0,1264,1102,-162,49.23,42.94,-6.3
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.5,5.9,47.0,1728,1819,91,188.78,198.73,9.94
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,10.5,5.9,47.0,3320,3111,-209,529.87,496.49,-33.38
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,10.5,5.9,47.0,4830,3545,-1285,651.57,478.25,-173.32
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.5,5.9,47.0,2548,2244,-304,116.19,102.35,-13.84
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,10.5,5.9,47.0,4116,3962,-154,375.38,361.36,-14.02
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,10.5,5.9,47.0,2212,1957,-255,86.16,76.21,-9.95
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.5,5.9,47.0,3024,3228,204,330.37,352.71,22.34
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,10.5,5.9,47.0,5810,5521,-289,927.28,881.2,-46.08
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,10.5,5.9,47.0,4485,3280,-1205,605.03,442.53,-162.49
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.5,5.9,47.0,2366,2077,-289,107.89,94.7,-13.18
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,10.5,5.9,47.0,3822,3666,-156,348.57,334.38,-14.19
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,10.5,5.9,47.0,2054,1810,-244,80.0,70.52,-9.49
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.5,5.9,47.0,2808,2987,179,306.77,326.37,19.6
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,10.5,5.9,47.0,5395,5109,-286,861.04,815.39,-45.65
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,10.5,5.9,47.0,3450,2523,-927,465.4,340.41,-125.0
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.5,5.9,47.0,1820,1598,-222,82.99,72.85,-10.14
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,10.5,5.9,47.0,2940,2820,-120,268.13,257.21,-10.91
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,10.5,5.9,47.0,1580,1393,-187,61.54,54.24,-7.3
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.5,5.9,47.0,2160,2298,138,235.98,251.05,15.07
+2. Cenário Base (Ritmo Atual + CKD Parcial),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,10.5,5.9,47.0,4150,3930,-220,662.34,627.22,-35.12
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,10.0,5.95,60.0,11730,7671,-4059,1582.38,1034.79,-547.58
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.95,60.0,6188,5209,-979,282.17,237.52,-44.65
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,10.0,5.95,60.0,9996,9502,-494,911.64,866.6,-45.04
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,10.0,5.95,60.0,5372,4568,-804,209.24,177.94,-31.3
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.95,60.0,7344,7972,628,802.33,870.94,68.61
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.95,60.0,14110,13186,-924,2251.96,2104.57,-147.39
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,10.0,5.95,60.0,4140,2707,-1433,558.49,365.22,-193.27
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.95,60.0,2184,1838,-346,99.59,83.83,-15.76
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,10.0,5.95,60.0,3528,3354,-174,321.75,305.86,-15.89
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,10.0,5.95,60.0,1896,1612,-284,73.85,62.8,-11.05
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.95,60.0,2592,2814,222,283.18,307.39,24.21
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.95,60.0,4980,4654,-326,794.81,742.79,-52.02
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,10.0,5.95,60.0,3105,2031,-1074,418.86,273.92,-144.95
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.95,60.0,1638,1379,-259,74.69,62.87,-11.82
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,10.0,5.95,60.0,2646,2515,-131,241.32,229.39,-11.92
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,10.0,5.95,60.0,1422,1209,-213,55.39,47.1,-8.28
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.95,60.0,1944,2110,166,212.38,230.54,18.16
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.95,60.0,3735,3491,-244,596.11,557.09,-39.02
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,10.0,5.95,60.0,2760,1805,-955,372.32,243.48,-128.84
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.95,60.0,1456,1226,-230,66.39,55.89,-10.51
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,10.0,5.95,60.0,2352,2236,-116,214.5,203.91,-10.6
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,10.0,5.95,60.0,1264,1075,-189,49.23,41.87,-7.36
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.95,60.0,1728,1876,148,188.78,204.93,16.14
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.95,60.0,3320,3103,-217,529.87,495.19,-34.68
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,10.0,5.95,60.0,4830,3203,-1627,651.57,432.14,-219.43
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.95,60.0,2548,2175,-373,116.19,99.19,-17.0
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,10.0,5.95,60.0,4116,3968,-148,375.38,361.9,-13.48
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,10.0,5.95,60.0,2212,1908,-304,86.16,74.31,-11.85
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.95,60.0,3024,3329,305,330.37,363.71,33.34
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.95,60.0,5810,5507,-303,927.28,878.89,-48.39
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,10.0,5.95,60.0,4485,2964,-1521,605.03,399.87,-205.16
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.95,60.0,2366,2013,-353,107.89,91.78,-16.1
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,10.0,5.95,60.0,3822,3672,-150,348.57,334.88,-13.69
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,10.0,5.95,60.0,2054,1765,-289,80.0,68.76,-11.24
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.95,60.0,2808,3081,273,306.77,336.55,29.78
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.95,60.0,5395,5096,-299,861.04,813.26,-47.79
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,10.0,5.95,60.0,3450,2280,-1170,465.4,307.59,-157.81
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,10.0,5.95,60.0,1820,1548,-272,82.99,70.6,-12.39
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,10.0,5.95,60.0,2940,2825,-115,268.13,257.6,-10.53
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,10.0,5.95,60.0,1580,1358,-222,61.54,52.89,-8.65
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,10.0,5.95,60.0,2160,2370,210,235.98,258.89,22.91
+2. Cenário Base (Ritmo Atual + CKD Parcial),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,10.0,5.95,60.0,4150,3920,-230,662.34,625.58,-36.76
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,11730,10434,-1296,1582.38,1407.52,-174.86
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,6188,5721,-467,282.17,260.89,-21.28
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,9996,9414,-582,911.64,858.53,-53.1
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,5372,4950,-422,209.24,192.8,-16.44
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,7344,7036,-308,802.33,768.72,-33.61
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,14110,13264,-846,2251.96,2116.94,-135.02
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4140,3683,-457,558.49,496.77,-61.71
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2184,2019,-165,99.59,92.08,-7.51
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,3528,3322,-206,321.75,303.01,-18.74
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1896,1747,-149,73.85,68.05,-5.8
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2592,2483,-109,283.18,271.31,-11.86
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,4980,4681,-299,794.81,747.16,-47.65
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,3105,2762,-343,418.86,372.58,-46.29
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1638,1514,-124,74.69,69.06,-5.63
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2646,2492,-154,241.32,227.26,-14.06
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1422,1310,-112,55.39,51.04,-4.35
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,1944,1863,-81,212.38,203.49,-8.9
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,3735,3511,-224,596.11,560.37,-35.74
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,2760,2455,-305,372.32,331.18,-41.14
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1456,1346,-110,66.39,61.39,-5.01
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2352,2215,-137,214.5,202.01,-12.49
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1264,1165,-99,49.23,45.37,-3.87
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,1728,1656,-72,188.78,180.88,-7.91
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,3320,3121,-199,529.87,498.1,-31.77
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4830,4357,-473,651.57,587.8,-63.77
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2548,2389,-159,116.19,108.95,-7.24
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,4116,3931,-185,375.38,358.53,-16.85
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,2212,2067,-145,86.16,80.52,-5.64
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,3024,2938,-86,330.37,321.03,-9.35
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,5810,5539,-271,927.28,884.06,-43.22
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,4485,4032,-453,605.03,543.9,-61.13
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,2366,2211,-155,107.89,100.82,-7.07
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,3822,3638,-184,348.57,331.76,-16.81
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,2054,1913,-141,80.0,74.5,-5.5
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2808,2719,-89,306.77,297.05,-9.72
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,5395,5126,-269,861.04,818.04,-43.0
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,12.25,5.75,13.0,3450,3101,-349,465.4,418.38,-47.02
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.25,5.75,13.0,1820,1701,-119,82.99,77.55,-5.44
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,12.25,5.75,13.0,2940,2798,-142,268.13,255.2,-12.93
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,12.25,5.75,13.0,1580,1471,-109,61.54,57.31,-4.23
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.25,5.75,13.0,2160,2092,-68,235.98,228.5,-7.48
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2026,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,12.25,5.75,13.0,4150,3943,-207,662.34,629.26,-33.08
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,12.5,6.05,28.0,11730,9521,-2209,1582.38,1284.33,-298.05
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.5,6.05,28.0,6188,5524,-664,282.17,251.9,-30.27
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,12.5,6.05,28.0,9996,9400,-596,911.64,857.25,-54.39
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,12.5,6.05,28.0,5372,4799,-573,209.24,186.91,-22.33
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.5,6.05,28.0,7344,7203,-141,802.33,786.89,-15.44
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,12.5,6.05,28.0,14110,13203,-907,2251.96,2107.27,-144.69
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,12.5,6.05,28.0,4140,3360,-780,558.49,453.29,-105.19
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.5,6.05,28.0,2184,1950,-234,99.59,88.91,-10.68
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,12.5,6.05,28.0,3528,3318,-210,321.75,302.56,-19.2
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,12.5,6.05,28.0,1896,1694,-202,73.85,65.97,-7.88
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.5,6.05,28.0,2592,2542,-50,283.18,277.73,-5.45
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,12.5,6.05,28.0,4980,4660,-320,794.81,743.74,-51.07
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,12.5,6.05,28.0,3105,2520,-585,418.86,339.97,-78.9
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.5,6.05,28.0,1638,1462,-176,74.69,66.68,-8.01
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,12.5,6.05,28.0,2646,2488,-158,241.32,226.92,-14.4
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,12.5,6.05,28.0,1422,1270,-152,55.39,49.48,-5.91
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.5,6.05,28.0,1944,1907,-37,212.38,208.29,-4.09
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,12.5,6.05,28.0,3735,3495,-240,596.11,557.81,-38.3
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,12.5,6.05,28.0,2760,2240,-520,372.32,302.19,-70.13
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.5,6.05,28.0,1456,1300,-156,66.39,59.27,-7.12
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,12.5,6.05,28.0,2352,2212,-140,214.5,201.71,-12.8
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,12.5,6.05,28.0,1264,1129,-135,49.23,43.98,-5.25
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.5,6.05,28.0,1728,1695,-33,188.78,185.15,-3.63
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,12.5,6.05,28.0,3320,3107,-213,529.87,495.83,-34.04
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,12.5,6.05,28.0,4830,3976,-854,651.57,536.35,-115.22
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.5,6.05,28.0,2548,2307,-241,116.19,105.2,-10.99
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,12.5,6.05,28.0,4116,3925,-191,375.38,358.0,-17.38
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,12.5,6.05,28.0,2212,2004,-208,86.16,78.05,-8.1
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.5,6.05,28.0,3024,3008,-16,330.37,328.61,-1.76
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,12.5,6.05,28.0,5810,5514,-296,927.28,880.02,-47.26
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,12.5,6.05,28.0,4485,3679,-806,605.03,496.3,-108.73
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.5,6.05,28.0,2366,2135,-231,107.89,97.34,-10.55
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,12.5,6.05,28.0,3822,3632,-190,348.57,331.26,-17.3
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,12.5,6.05,28.0,2054,1854,-200,80.0,72.23,-7.78
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.5,6.05,28.0,2808,2783,-25,306.77,304.07,-2.7
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,12.5,6.05,28.0,5395,5102,-293,861.04,814.3,-46.74
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,12.5,6.05,28.0,3450,2830,-620,465.4,381.77,-83.64
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.5,6.05,28.0,1820,1642,-178,82.99,74.88,-8.11
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,12.5,6.05,28.0,2940,2794,-146,268.13,254.82,-13.31
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,12.5,6.05,28.0,1580,1426,-154,61.54,55.56,-5.98
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.5,6.05,28.0,2160,2141,-19,235.98,233.9,-2.08
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2027,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,12.5,6.05,28.0,4150,3925,-225,662.34,626.39,-35.95
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,12.0,6.2,42.0,11730,8578,-3152,1582.38,1157.21,-425.16
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.0,6.2,42.0,6188,5309,-879,282.17,242.1,-40.07
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,12.0,6.2,42.0,9996,9389,-607,911.64,856.3,-55.33
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,12.0,6.2,42.0,5372,4650,-722,209.24,181.12,-28.12
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.0,6.2,42.0,7344,7379,35,802.33,806.11,3.78
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,12.0,6.2,42.0,14110,13144,-966,2251.96,2097.86,-154.1
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,12.0,6.2,42.0,4140,3028,-1112,558.49,408.43,-150.06
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.0,6.2,42.0,2184,1874,-310,99.59,85.45,-14.14
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,12.0,6.2,42.0,3528,3314,-214,321.75,302.22,-19.53
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,12.0,6.2,42.0,1896,1641,-255,73.85,63.92,-9.92
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.0,6.2,42.0,2592,2604,12,283.18,284.51,1.34
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,12.0,6.2,42.0,4980,4639,-341,794.81,740.42,-54.39
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,12.0,6.2,42.0,3105,2271,-834,418.86,306.32,-112.54
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.0,6.2,42.0,1638,1405,-233,74.69,64.09,-10.61
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,12.0,6.2,42.0,2646,2485,-161,241.32,226.67,-14.65
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,12.0,6.2,42.0,1422,1231,-191,55.39,47.94,-7.44
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.0,6.2,42.0,1944,1953,9,212.38,213.38,1.0
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,12.0,6.2,42.0,3735,3479,-256,596.11,555.31,-40.79
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,12.0,6.2,42.0,2760,2018,-742,372.32,272.29,-100.04
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.0,6.2,42.0,1456,1249,-207,66.39,56.96,-9.43
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,12.0,6.2,42.0,2352,2209,-143,214.5,201.48,-13.02
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,12.0,6.2,42.0,1264,1094,-170,49.23,42.62,-6.62
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.0,6.2,42.0,1728,1736,8,188.78,189.67,0.89
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,12.0,6.2,42.0,3320,3093,-227,529.87,493.61,-36.26
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,12.0,6.2,42.0,4830,3582,-1248,651.57,483.26,-168.3
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.0,6.2,42.0,2548,2217,-331,116.19,101.1,-15.09
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,12.0,6.2,42.0,4116,3921,-195,375.38,357.6,-17.78
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,12.0,6.2,42.0,2212,1942,-270,86.16,75.64,-10.52
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.0,6.2,42.0,3024,3081,57,330.37,336.64,6.27
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,12.0,6.2,42.0,5810,5489,-321,927.28,876.09,-51.19
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,12.0,6.2,42.0,4485,3315,-1170,605.03,447.18,-157.85
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.0,6.2,42.0,2366,2052,-314,107.89,93.55,-14.34
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,12.0,6.2,42.0,3822,3628,-194,348.57,330.9,-17.67
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,12.0,6.2,42.0,2054,1797,-257,80.0,69.99,-10.01
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.0,6.2,42.0,2808,2851,43,306.77,311.5,4.73
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,12.0,6.2,42.0,5395,5079,-316,861.04,810.66,-50.38
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,12.0,6.2,42.0,3450,2550,-900,465.4,343.98,-121.42
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,12.0,6.2,42.0,1820,1578,-242,82.99,71.96,-11.03
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,12.0,6.2,42.0,2940,2791,-149,268.13,254.54,-13.59
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,12.0,6.2,42.0,1580,1382,-198,61.54,53.84,-7.7
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,12.0,6.2,42.0,2160,2193,33,235.98,239.62,3.64
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2028,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,12.0,6.2,42.0,4150,3907,-243,662.34,623.59,-38.75
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,11.75,6.3,56.0,11730,7534,-4196,1582.38,1016.39,-565.99
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,6.3,56.0,6188,5063,-1125,282.17,230.86,-51.31
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,11.75,6.3,56.0,9996,9395,-601,911.64,856.84,-54.8
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,11.75,6.3,56.0,5372,4498,-874,209.24,175.21,-34.02
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,6.3,56.0,7344,7591,247,802.33,829.29,26.96
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,11.75,6.3,56.0,14110,13100,-1010,2251.96,2090.8,-161.15
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,11.75,6.3,56.0,4140,2659,-1481,558.49,358.72,-199.76
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,6.3,56.0,2184,1787,-397,99.59,81.48,-18.11
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,11.75,6.3,56.0,3528,3316,-212,321.75,302.41,-19.34
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,11.75,6.3,56.0,1896,1588,-308,73.85,61.84,-12.01
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,6.3,56.0,2592,2679,87,283.18,292.69,9.51
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,11.75,6.3,56.0,4980,4624,-356,794.81,737.93,-56.88
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,11.75,6.3,56.0,3105,1994,-1111,418.86,269.04,-149.82
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,6.3,56.0,1638,1340,-298,74.69,61.11,-13.58
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,11.75,6.3,56.0,2646,2487,-159,241.32,226.81,-14.51
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,11.75,6.3,56.0,1422,1191,-231,55.39,46.38,-9.01
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,6.3,56.0,1944,2009,65,212.38,219.52,7.14
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,11.75,6.3,56.0,3735,3468,-267,596.11,553.45,-42.66
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,11.75,6.3,56.0,2760,1773,-987,372.32,239.15,-133.17
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,6.3,56.0,1456,1191,-265,66.39,54.32,-12.07
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,11.75,6.3,56.0,2352,2211,-141,214.5,201.61,-12.89
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,11.75,6.3,56.0,1264,1058,-206,49.23,41.23,-8.01
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,6.3,56.0,1728,1786,58,188.78,195.13,6.34
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,11.75,6.3,56.0,3320,3082,-238,529.87,491.95,-37.92
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,11.75,6.3,56.0,4830,3146,-1684,651.57,424.45,-227.11
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,6.3,56.0,2548,2114,-434,116.19,96.41,-19.78
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,11.75,6.3,56.0,4116,3924,-192,375.38,357.82,-17.55
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,11.75,6.3,56.0,2212,1879,-333,86.16,73.17,-12.99
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,6.3,56.0,3024,3170,146,330.37,346.32,15.95
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,11.75,6.3,56.0,5810,5471,-339,927.28,873.14,-54.13
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,11.75,6.3,56.0,4485,2911,-1574,605.03,392.76,-212.27
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,6.3,56.0,2366,1956,-410,107.89,89.21,-18.68
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,11.75,6.3,56.0,3822,3631,-191,348.57,331.1,-17.46
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,11.75,6.3,56.0,2054,1738,-316,80.0,67.71,-12.3
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,6.3,56.0,2808,2933,125,306.77,320.46,13.68
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,11.75,6.3,56.0,5395,5062,-333,861.04,807.94,-53.1
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,11.75,6.3,56.0,3450,2240,-1210,465.4,302.12,-163.28
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.75,6.3,56.0,1820,1505,-315,82.99,68.62,-14.37
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,11.75,6.3,56.0,2940,2793,-147,268.13,254.69,-13.43
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,11.75,6.3,56.0,1580,1337,-243,61.54,52.08,-9.46
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.75,6.3,56.0,2160,2256,96,235.98,246.51,10.53
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2029,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,11.75,6.3,56.0,4150,3894,-256,662.34,621.49,-40.85
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Powertrain Combustão & Exaustão,2941-7,11.5,6.4,70.0,11730,6484,-5246,1582.38,874.68,-707.7
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.5,6.4,70.0,6188,4812,-1376,282.17,219.44,-62.73
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Suspensão, Eixos & Direção",2944-1,11.5,6.4,70.0,9996,9394,-602,911.64,856.75,-54.89
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,Freios & Sistemas Regenerativos,2943-3,11.5,6.4,70.0,5372,4343,-1029,209.24,169.18,-40.06
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.5,6.4,70.0,7344,7798,454,802.33,851.88,49.55
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Bernardo do Campo,Grande ABC,-23.6914,-46.5646,"Estamparia, Carroceria & Acabamento",2930-1,11.5,6.4,70.0,14110,13046,-1064,2251.96,2082.22,-169.74
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Santo André,Grande ABC,-23.6742,-46.5436,Powertrain Combustão & Exaustão,2941-7,11.5,6.4,70.0,4140,2288,-1852,558.49,308.71,-249.78
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.5,6.4,70.0,2184,1698,-486,99.59,77.45,-22.14
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Suspensão, Eixos & Direção",2944-1,11.5,6.4,70.0,3528,3316,-212,321.75,302.38,-19.37
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Santo André,Grande ABC,-23.6742,-46.5436,Freios & Sistemas Regenerativos,2943-3,11.5,6.4,70.0,1896,1533,-363,73.85,59.71,-14.14
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.5,6.4,70.0,2592,2752,160,283.18,300.67,17.49
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Santo André,Grande ABC,-23.6742,-46.5436,"Estamparia, Carroceria & Acabamento",2930-1,11.5,6.4,70.0,4980,4605,-375,794.81,734.9,-59.91
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Diadema,Grande ABC,-23.6813,-46.6205,Powertrain Combustão & Exaustão,2941-7,11.5,6.4,70.0,3105,1716,-1389,418.86,231.53,-187.33
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.5,6.4,70.0,1638,1274,-364,74.69,58.09,-16.61
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Suspensão, Eixos & Direção",2944-1,11.5,6.4,70.0,2646,2487,-159,241.32,226.79,-14.53
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Diadema,Grande ABC,-23.6813,-46.6205,Freios & Sistemas Regenerativos,2943-3,11.5,6.4,70.0,1422,1150,-272,55.39,44.78,-10.6
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.5,6.4,70.0,1944,2064,120,212.38,225.5,13.12
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Diadema,Grande ABC,-23.6813,-46.6205,"Estamparia, Carroceria & Acabamento",2930-1,11.5,6.4,70.0,3735,3453,-282,596.11,551.18,-44.93
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Powertrain Combustão & Exaustão,2941-7,11.5,6.4,70.0,2760,1526,-1234,372.32,205.81,-166.52
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.5,6.4,70.0,1456,1132,-324,66.39,51.63,-14.76
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Suspensão, Eixos & Direção",2944-1,11.5,6.4,70.0,2352,2210,-142,214.5,201.59,-12.91
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,Freios & Sistemas Regenerativos,2943-3,11.5,6.4,70.0,1264,1022,-242,49.23,39.81,-9.43
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.5,6.4,70.0,1728,1835,107,188.78,200.44,11.66
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,São Caetano do Sul,Grande ABC,-23.6229,-46.5548,"Estamparia, Carroceria & Acabamento",2930-1,11.5,6.4,70.0,3320,3070,-250,529.87,489.93,-39.94
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Powertrain Combustão & Exaustão,2941-7,11.5,6.4,70.0,4830,2708,-2122,651.57,365.28,-286.29
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.5,6.4,70.0,2548,2010,-538,116.19,91.64,-24.55
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Suspensão, Eixos & Direção",2944-1,11.5,6.4,70.0,4116,3923,-193,375.38,357.79,-17.59
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,Freios & Sistemas Regenerativos,2943-3,11.5,6.4,70.0,2212,1814,-398,86.16,70.65,-15.51
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.5,6.4,70.0,3024,3256,232,330.37,355.76,25.38
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Taubaté / S.J. Campos,Vale do Paraíba,-23.0264,-45.5553,"Estamparia, Carroceria & Acabamento",2930-1,11.5,6.4,70.0,5810,5448,-362,927.28,869.56,-57.72
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Powertrain Combustão & Exaustão,2941-7,11.5,6.4,70.0,4485,2506,-1979,605.03,338.0,-267.03
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.5,6.4,70.0,2366,1860,-506,107.89,84.8,-23.09
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Suspensão, Eixos & Direção",2944-1,11.5,6.4,70.0,3822,3630,-192,348.57,331.07,-17.5
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,Freios & Sistemas Regenerativos,2943-3,11.5,6.4,70.0,2054,1678,-376,80.0,65.37,-14.63
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.5,6.4,70.0,2808,3013,205,306.77,329.19,22.42
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Sorocaba / Indaiatuba,Interior Sul,-23.5015,-47.4526,"Estamparia, Carroceria & Acabamento",2930-1,11.5,6.4,70.0,5395,5041,-354,861.04,804.62,-56.42
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Powertrain Combustão & Exaustão,2941-7,11.5,6.4,70.0,3450,1927,-1523,465.4,260.0,-205.41
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Arrefecimento, Radiadores & Gestão Térmica",2949-2,11.5,6.4,70.0,1820,1430,-390,82.99,65.23,-17.76
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Suspensão, Eixos & Direção",2944-1,11.5,6.4,70.0,2940,2792,-148,268.13,254.67,-13.46
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,Freios & Sistemas Regenerativos,2943-3,11.5,6.4,70.0,1580,1291,-289,61.54,50.29,-11.25
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Eletrônica Embarcada, Chicotes & Sensores",2945-0,11.5,6.4,70.0,2160,2318,158,235.98,253.22,17.24
+3. Choque Efeito Tesoura (CKD Alto + Juros Rígidos),2030,Campinas / Limeira,Interior Centro,-22.9099,-47.0626,"Estamparia, Carroceria & Acabamento",2930-1,11.5,6.4,70.0,4150,3878,-272,662.34,618.94,-43.4
